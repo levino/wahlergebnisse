@@ -6,4 +6,4 @@ resources:
 images:
 - name: ghcr.io/levino/wahlergebnisse
   newName: ghcr.io/levino/wahlergebnisse
-  newTag: 804cd0eb21882b55f816e486222254cb81b52afc
+  newTag: cfa0fdd748a998df7236f5c46b69041c9fecaae5
