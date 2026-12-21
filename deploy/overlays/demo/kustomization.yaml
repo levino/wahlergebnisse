@@ -9,4 +9,4 @@ patches:
 images:
 - name: ghcr.io/levino/wahlergebnisse
   newName: ghcr.io/levino/wahlergebnisse
-  newTag: cfa0fdd748a998df7236f5c46b69041c9fecaae5
+  newTag: 2110d04d091a60c783df69f780dabe7d6e76c36e
